@@ -9,9 +9,9 @@ Static HTML/CSS site for GitHub Pages. No build step, external fonts or site ana
 
 The Dramadoku homepage card links to its [privacy policy](en/games/dramadoku/privacy/index.html) and [terms of use](en/games/dramadoku/terms/index.html). These pages mirror the game's bundled English privacy revision 13 and terms revision 9, dated December 2, 2026. The policy explains when Google AdMob may use the Android advertising ID for rewarded and interstitial ads, how players can change their choices, and how optional gameplay statistics use separate identifiers. The [October 16 policy](en/games/dramadoku/privacy/2026-10-16/index.html) remains available for earlier offline builds. Privacy and support requests go to mengjingchanyu@gmail.com.
 
-The card reuses the current 512×512 Android D icon (`assets/dramadoku.png`), an
-interim release asset rather than a newly approved final illustration. Existing
-product cards, policies, shared CSS and `app-ads.txt` should retain their behavior.
+The card uses the same 512×512 cat, magnifying glass and duck icon as the Android
+launcher and Google Play listing. Copy `assets/android/cat_duck_v3/launcher.png`
+from the game project to `assets/dramadoku.png` when syncing this version.
 
 When updating the game, recheck its permissions, SDKs and data handling. Mirror
 the reviewed English documents from the game's `assets/legal/dramadoku_privacy.json`
