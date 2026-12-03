@@ -46,7 +46,9 @@ are not copied into this public website repository.
 
 The [English game page](en/games/the-cube/index.html) introduces Endless and Adventure. The homepage card and the game page both link to the [published Android listing](https://play.google.com/store/apps/details?id=com.tesselox.game).
 
-The gallery uses three real game frames. The opening board comes from `docs/previews/play_store/screenshots/01-default-monsoon.png` in the game repository. The wave and Setting Sail frames are images 1 and 6 from the English store listing. The hero uses the neon board from the listing’s feature graphic. The website serves these images locally as WebP and uses the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
+The gallery follows the six screenshots on the English Google Play listing. The matching PNGs are in `docs/previews/play_store_20261117/screenshots/` in the game repository. Each image under `assets/games/the-cube/screenshots/` has a 432 × 768 preview and a linked 1080 × 1920 WebP. The page also shows the complete store feature graphic and the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
+
+The detail page supplies a compact badge size and responsive image widths in its HTML so cached or unavailable stylesheets still leave the page readable. When editing `assets/games/the-cube/detail.css`, update its stylesheet URL in the page with the first 12 hexadecimal characters of the new file’s SHA-256.
 
 ## The Cube privacy policy
 
