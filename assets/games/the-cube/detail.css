@@ -1,13 +1,22 @@
 .cube-overview {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  grid-template-areas: "icon title download" "icon lead download";
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas: "icon platform" "icon title" "icon lead" "actions actions";
   align-items: center;
-  column-gap: clamp(18px, 3vw, 36px);
+  column-gap: clamp(18px, 2.5vw, 28px);
   row-gap: 9px;
   padding: 14px 0 clamp(30px, 4vw, 54px);
 }
-.cube-icon { grid-area: icon; border-radius: 20px; }
+.cube-icon { grid-area: icon; border-radius: 23%; box-shadow: 0 8px 22px #213e3929; }
+.cube-platform {
+  grid-area: platform;
+  margin: 0;
+  color: #596d55;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
 .cube-overview h1 {
   grid-area: title;
   margin: 0;
@@ -15,9 +24,26 @@
   line-height: 1.07;
   letter-spacing: -.045em;
 }
-.cube-lead { grid-area: lead; max-width: 60ch; margin: 0; color: #52645b; }
-.cube-download { grid-area: download; display: flex; flex-direction: column; align-items: center; gap: 5px 12px; }
-.cube-download > a:last-child { font-size: 14px; padding: 5px 0; }
+.cube-lead { grid-area: lead; max-width: 68ch; margin: 0; color: #52645b; }
+.cube-actions {
+  grid-area: actions;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px clamp(8px, 2vw, 24px);
+  margin-top: 10px;
+}
+/* Align the visible badge edge with the icon despite the PNG's transparent margin. */
+.cube-actions .play-badge { margin-inline-start: -10px; }
+.cube-actions a:not(.play-badge) {
+  min-height: 44px;
+  padding-block: 10px;
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration-color: #a8b6aa;
+  text-underline-offset: 6px;
+}
+.cube-actions a:hover { text-decoration-color: currentColor; }
 
 .cube-instructions {
   display: grid;
@@ -63,14 +89,21 @@
 .cube-support p { max-width: 65ch; margin-bottom: 14px; }
 
 @media (max-width: 760px) {
-  .cube-overview { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "icon title" "lead lead" "download download"; row-gap: 13px; }
+  .cube-overview { grid-template-areas: "icon platform" "icon title" "lead lead" "actions actions"; }
   .cube-icon { width: 66px; border-radius: 14px; }
   .cube-overview h1 { font-size: clamp(33px, 6.8vw, 47px); }
-  .cube-download { flex-direction: row; flex-wrap: wrap; justify-self: start; }
-  .cube-download .play-badge { margin-inline-start: -10px; }
+  .cube-actions { margin-top: 4px; }
   .cube-instructions { grid-template-columns: 1fr; gap: 22px; }
   .cube-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cube-support { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (min-width: 320px) and (max-width: 550px) {
+  .cube-actions {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    justify-items: start;
+  }
 }
 @media (max-width: 520px) {
   .cube-mode-grid { grid-template-columns: 1fr; gap: 10px; }
