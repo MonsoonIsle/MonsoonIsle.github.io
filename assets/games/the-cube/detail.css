@@ -59,7 +59,7 @@
   padding-block: 10px;
   font-size: 14px;
   white-space: nowrap;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .cube-instructions {
