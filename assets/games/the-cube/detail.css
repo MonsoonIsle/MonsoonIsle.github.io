@@ -55,11 +55,24 @@
 /* Align the visible badge edge with the icon despite the PNG's transparent margin. */
 .cube-actions .play-badge { margin-inline-start: -10px; }
 .cube-actions a:not(.play-badge) {
+  display: inline-flex;
+  align-items: center;
   min-height: 44px;
-  padding-block: 10px;
+  color: #4a5f56;
   font-size: 14px;
+  line-height: 1.68;
   white-space: nowrap;
-  text-decoration: underline;
+  text-decoration: none;
+  transition: color .15s ease;
+}
+.cube-action-label {
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(20, 46, 38, .24);
+  transition: border-color .15s ease;
+}
+.cube-actions a:not(.play-badge):is(:hover, :focus-visible) { color: #c46818; }
+.cube-actions a:is(:hover, :focus-visible) .cube-action-label {
+  border-bottom-color: currentColor;
 }
 
 .cube-instructions {
