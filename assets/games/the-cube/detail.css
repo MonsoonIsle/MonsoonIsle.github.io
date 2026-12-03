@@ -1,3 +1,22 @@
+.cube-back {
+  padding-inline: 8px 10px;
+  margin-inline-start: -8px;
+  margin-bottom: 0;
+  border-radius: 6px;
+  color: #52645b;
+  font-weight: 500;
+  text-decoration: none;
+}
+.cube-back::before {
+  content: "";
+  width: .5em;
+  height: .5em;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.cube-back:hover, .cube-back:focus-visible { color: #234c44; background-color: #e9eee6; }
+
 .cube-overview {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -5,7 +24,7 @@
   align-items: center;
   column-gap: clamp(18px, 2.5vw, 28px);
   row-gap: 9px;
-  padding: 14px 0 clamp(30px, 4vw, 54px);
+  padding: 6px 0 clamp(18px, 2.5vw, 30px);
 }
 .cube-icon { grid-area: icon; border-radius: 23%; box-shadow: 0 8px 22px #213e3929; }
 .cube-platform {
@@ -40,18 +59,16 @@
   padding-block: 10px;
   font-size: 14px;
   white-space: nowrap;
-  text-decoration-color: #a8b6aa;
-  text-underline-offset: 6px;
+  text-decoration: none;
 }
-.cube-actions a:hover { text-decoration-color: currentColor; }
 
 .cube-instructions {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: clamp(24px, 4vw, 54px);
   align-items: center;
-  border-block: 1px solid #dce1d6;
-  padding-block: clamp(24px, 3.5vw, 44px);
+  border-bottom: 1px solid #dce1d6;
+  padding-bottom: clamp(24px, 3.5vw, 44px);
 }
 .cube-instructions img { display: block; width: 100%; border-radius: 12px; }
 .cube-instructions h2, .cube-modes h2, .cube-gallery h2, .cube-support h2 {
