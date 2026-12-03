@@ -42,6 +42,12 @@ The game's private `docs/DEPLOYMENT.md` and `docs/releases/ANDROID_0_1_0_1.json`
 record its build verification; private code, packages and signing credentials
 are not copied into this public website repository.
 
+## The Cube game page
+
+The [English game page](en/games/the-cube/index.html) introduces Endless and Adventure. The homepage card and the game page both link to the [published Android listing](https://play.google.com/store/apps/details?id=com.tesselox.game).
+
+The gallery uses three real game frames. The opening board comes from `docs/previews/play_store/screenshots/01-default-monsoon.png` in the game repository. The wave and Setting Sail frames are images 1 and 6 from the English store listing. The hero uses the neon board from the listing’s feature graphic. The website serves these images locally as WebP and uses the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
+
 ## The Cube privacy policy
 
 `en/games/the-cube/privacy/index.html` is The Cube's effective privacy policy,
