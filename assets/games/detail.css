@@ -102,6 +102,12 @@
   border-bottom: 1px solid #dce1d6;
   padding-bottom: clamp(24px, 3.5vw, 44px);
 }
+.detail-text-instructions {
+  grid-template-columns: 1fr 2fr;
+  align-items: start;
+  gap: 14px 20px;
+}
+.detail-text-instructions p:first-child { margin-top: 0; }
 .detail-instructions img { display: block; width: 100%; border-radius: 12px; }
 .detail-instructions h2, .detail-modes h2, .detail-gallery h2, .detail-support h2 {
   font-size: clamp(26px, 3vw, 36px);
@@ -131,7 +137,6 @@
 .detail-gallery-grid a { display: block; border-radius: 9px; cursor: zoom-in; }
 .detail-gallery-grid a:focus-visible { outline-color: #f3d994; }
 .detail-gallery-grid img { display: block; width: 100%; border-radius: inherit; }
-.detail-portrait-gallery img { aspect-ratio: 9 / 20; object-fit: contain; background: #1a3631; }
 .detail-gallery-grid figcaption { color: #dbe6df; margin-top: 11px; font-size: 14px; line-height: 1.5; }
 .detail-gallery-grid strong { display: block; margin-bottom: 3px; font-size: 16px; font-weight: 600; color: #faf5e8; }
 

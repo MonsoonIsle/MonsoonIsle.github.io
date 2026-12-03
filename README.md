@@ -7,14 +7,12 @@ Static HTML/CSS site for GitHub Pages. No build step, external fonts or site ana
 
 ## Dramadoku game and legal pages
 
-The homepage card opens the [English game page](en/games/dramadoku/index.html). It introduces the investigation rules, shows six in-game screenshots, and links to player support and the two legal pages. The Google Play status stays informational until the public listing is available.
+The homepage card opens the [English game page](en/games/dramadoku/index.html). It introduces the investigation rules and chapters, and links to player support and the two legal pages. The Google Play status stays informational until the public listing is available.
 
 The Dramadoku homepage card links to its [privacy policy](en/games/dramadoku/privacy/index.html) and [terms of use](en/games/dramadoku/terms/index.html). These pages mirror the game's bundled English privacy revision 13 and terms revision 9, dated December 2, 2026. The policy explains when Google AdMob may use the Android advertising ID for rewarded and interstitial ads, how players can change their choices, and how optional gameplay statistics use separate identifiers. The [October 16 policy](en/games/dramadoku/privacy/2026-10-16/index.html) remains available for earlier offline builds. Privacy and support requests go to mengjingchanyu@gmail.com.
 
 The card and game page use `assets/games/dramadoku/icon.webp`, a 512×512 web
-export of the game's `assets/android/cat_duck_v3/launcher.png`. The banner is
-from `assets/art/marketing/google_play/feature_v1/dramadoku-feature-v1-1024x500.png`
-in the game project. Use English runtime captures for the screenshot gallery.
+export of the game's `assets/android/cat_duck_v3/launcher.png`.
 
 When updating the game, recheck its permissions, SDKs and data handling. Mirror
 the reviewed English documents from the game's `assets/legal/dramadoku_privacy.json`
