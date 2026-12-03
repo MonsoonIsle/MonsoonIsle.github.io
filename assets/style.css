@@ -40,10 +40,10 @@ nav{align-items:center}@media(max-width:440px){nav{gap:10px}}
 .game-actions .play-badge { margin-inline-start: -10px; }
 .play-badge { display: inline-flex; align-items: center; max-width: 100%; border-radius: 6px; }
 .play-badge img { display: block; width: 166px; max-width: 100%; height: auto; }
-.cube-card h3 { line-height: 1.18; }
-.cube-card h3 a { text-decoration: none; }
-.cube-card h3 a:hover { text-decoration: underline; }
-.cube-card .game-art { align-self: center; }
+.game-card h3:has(a) { line-height: 1.18; }
+.game-card h3 a { text-decoration: none; }
+.game-card h3 a:hover { text-decoration: underline; }
+.game-card a.game-art { align-self: center; }
 
 .cube-back { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; margin-bottom: 10px; font-size: 14px; }
 .cube-hero {

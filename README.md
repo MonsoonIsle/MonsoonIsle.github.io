@@ -5,13 +5,16 @@ Static HTML/CSS site for GitHub Pages. No build step, external fonts or site ana
 - English home: https://monsoonisle.github.io/en/
 - English privacy policy (Google Play): https://monsoonisle.github.io/en/games/the-arrow/privacy/
 
-## Dramadoku legal pages
+## Dramadoku game and legal pages
+
+The homepage card opens the [English game page](en/games/dramadoku/index.html). It introduces the investigation rules, shows six in-game screenshots, and links to player support and the two legal pages. The Google Play status stays informational until the public listing is available.
 
 The Dramadoku homepage card links to its [privacy policy](en/games/dramadoku/privacy/index.html) and [terms of use](en/games/dramadoku/terms/index.html). These pages mirror the game's bundled English privacy revision 13 and terms revision 9, dated December 2, 2026. The policy explains when Google AdMob may use the Android advertising ID for rewarded and interstitial ads, how players can change their choices, and how optional gameplay statistics use separate identifiers. The [October 16 policy](en/games/dramadoku/privacy/2026-10-16/index.html) remains available for earlier offline builds. Privacy and support requests go to mengjingchanyu@gmail.com.
 
-The card uses the same 512×512 cat, magnifying glass and duck icon as the Android
-launcher and Google Play listing. Copy `assets/android/cat_duck_v3/launcher.png`
-from the game project to `assets/dramadoku.png` when syncing this version.
+The card and game page use `assets/games/dramadoku/icon.webp`, a 512×512 web
+export of the game's `assets/android/cat_duck_v3/launcher.png`. The banner is
+from `assets/art/marketing/google_play/feature_v1/dramadoku-feature-v1-1024x500.png`
+in the game project. Use English runtime captures for the screenshot gallery.
 
 When updating the game, recheck its permissions, SDKs and data handling. Mirror
 the reviewed English documents from the game's `assets/legal/dramadoku_privacy.json`
@@ -48,7 +51,7 @@ The [English game page](en/games/the-cube/index.html) introduces Endless and Adv
 
 The gallery follows the six screenshots on the English Google Play listing. The matching PNGs are in `docs/previews/play_store_20261117/screenshots/` in the game repository. Each image under `assets/games/the-cube/screenshots/` has a 432 × 768 preview and a linked 1080 × 1920 WebP. The page also shows the complete store feature graphic and the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
 
-The detail page supplies a compact badge size and responsive image widths in its HTML so cached or unavailable stylesheets still leave the page readable. When editing `assets/games/the-cube/detail.css`, update its stylesheet URL in the page with the first 12 hexadecimal characters of the new file’s SHA-256.
+The game pages share `assets/games/detail.css`. When editing it, update its URL on both pages with the first 12 hexadecimal characters of the new file’s SHA-256. The older `assets/games/the-cube/detail.css` remains available for cached versions of The Cube page.
 
 ## The Cube privacy policy
 
