@@ -49,7 +49,11 @@ The [English game page](en/games/the-cube/index.html) introduces Endless and Adv
 
 The gallery follows the six screenshots on the English Google Play listing. The matching PNGs are in `docs/previews/play_store_20261117/screenshots/` in the game repository. Each image under `assets/games/the-cube/screenshots/` has a 432 × 768 preview and a linked 1080 × 1920 WebP. The page also shows the complete store feature graphic and the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
 
-The game pages share `assets/games/detail.css`. When editing it, update its URL on both pages with the first 12 hexadecimal characters of the new file’s SHA-256. The older `assets/games/the-cube/detail.css` remains available for cached versions of The Cube page.
+The game pages share `assets/games/detail.css`. When editing it, update its URL on all three pages with the first 12 hexadecimal characters of the new file’s SHA-256. The older `assets/games/the-cube/detail.css` remains available for cached versions of The Cube page.
+
+## The Arrow game page
+
+The [English game page](en/games/the-arrow/index.html) and homepage card link to [The Arrow on Google Play](https://play.google.com/store/apps/details?id=com.monsoonisle.thearrow). The banner and six screenshots come from `marketing/google-play/final/` in the local TheArrow workspace. Use `feature-graphic.png` and the six numbered PNGs for web exports. The gallery serves 432 × 768 previews and links to the full 1080 × 1920 images.
 
 ## The Cube privacy policy
 
@@ -298,7 +302,7 @@ Before publishing the policy with a game release, complete these implementation 
 - Confirm that Monsoon Isle and the contact details identify the operator consistently with the store listing; add legal identity, address or regional representative details if required for the release territories.
 - Keep the game's `data/settings_content.gd` and `docs/legal/privacy-policy.md` synchronized with this policy; all three describe the new controls as of October 9, 2026. Reconcile the Play Data safety form with the final SDK behavior, including crash diagnostics, identifiers and advertising measurement. Local source and policy updates do not confirm store declarations or public website deployment.
 - The Arrow and The Cube use the existing publisher `pub-8551268736492401`; the root `app-ads.txt` already contains its direct-seller entry. No duplicate line is needed. Verify the public file and AdMob crawl status separately.
-- After the Play listing is publicly accessible, add its verified download link to the homepage. Do not label the game publicly released based only on a local AAB export or upload.
+- Verify the existing Google Play links on the homepage and The Arrow game page when updating the store listing.
 
 Website validation on October 9, 2026: the eight added or changed disclosure paragraphs match the game policy; all 12 section anchors are unique and resolve, and local links and assets return HTTP 200. Browser checks at 320, 390, 768 and 1280 CSS pixels passed without horizontal overflow, with working section navigation and visible keyboard focus. The 390 px and 1280 px screenshots were reviewed. The Cube policy, its README section, shared styles, homepage and app-ads.txt were unchanged. Public deployment and Play declarations remain separate checks.
 
