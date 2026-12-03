@@ -238,8 +238,10 @@ historical; the versioned documents describe the updated client's controls.
 The source of legal JSON is the TheArrow repository. Run its
 `tools/sync_legal_documents.py --update --website-root <this checkout>` to prepare
 the legal directory. Keep original JSON bytes intact: `.gitattributes` disables
-newline conversion for those hashed files. When the policy changes, synchronize
-the styled `/privacy/` article from the same sections and update the sitemap.
+newline conversion for those hashed files. The homepage links to the styled
+reading pages at `/en/games/the-arrow/privacy/` and `/en/games/the-arrow/terms/`.
+When either document changes, sync its reading page from the sections in the
+corresponding manifest revision and update the sitemap.
 
 `app-ads.txt` retains the existing Google direct publisher record and adds the
 162 missing seller records shown in the Unity dashboard on October 23, 2026,
