@@ -47,13 +47,13 @@ are not copied into this public website repository.
 
 The [English game page](en/games/the-cube/index.html) introduces Endless and Adventure. Its header links to Google Play, the on-page player support section, the privacy policy and the terms of use. The homepage card also links to the [published Android listing](https://play.google.com/store/apps/details?id=com.tesselox.game).
 
-The gallery follows the six screenshots on the English Google Play listing. The matching PNGs are in `docs/previews/play_store_20261117/screenshots/` in the game repository. Each image under `assets/games/the-cube/screenshots/` has a 432 × 768 preview and a linked 1080 × 1920 WebP. The page also shows the complete store feature graphic and the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
+The gallery follows the six screenshots on the English Google Play listing. The matching PNGs are in `docs/previews/play_store_20261117/screenshots/` in the game repository. Each image under `assets/games/the-cube/screenshots/` has a 432 × 768 preview and a linked 1080 × 1920 WebP. The beach banner comes from the [Google Play developer page](https://play.google.com/store/apps/developer?id=Lappland). The page also shows the [English Google Play badge](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png).
 
 The game pages share `assets/games/detail.css`. When editing it, update its URL on all three pages with the first 12 hexadecimal characters of the new file’s SHA-256. The older `assets/games/the-cube/detail.css` remains available for cached versions of The Cube page.
 
 ## The Arrow game page
 
-The [English game page](en/games/the-arrow/index.html) and homepage card link to [The Arrow on Google Play](https://play.google.com/store/apps/details?id=com.monsoonisle.thearrow). The banner and six screenshots come from `marketing/google-play/final/` in the local TheArrow workspace. Use `feature-graphic.png` and the six numbered PNGs for web exports. The gallery serves 432 × 768 previews and links to the full 1080 × 1920 images.
+The [English game page](en/games/the-arrow/index.html) and homepage card link to [The Arrow on Google Play](https://play.google.com/store/apps/details?id=com.monsoonisle.thearrow). The banner with the arrow heart comes from the [Google Play developer page](https://play.google.com/store/apps/developer?id=Lappland). The gallery uses the six numbered PNGs in `marketing/google-play/final/` in the local TheArrow workspace. It serves 432 × 768 previews and links to the full 1080 × 1920 images.
 
 ## The Cube privacy policy
 
