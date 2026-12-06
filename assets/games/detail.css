@@ -108,11 +108,11 @@
 
 .detail-banner {
   margin: 0 0 clamp(24px, 3.5vw, 40px);
-  border-radius: 16px;
+  border-radius: 18px;
   overflow: hidden;
-  border: 1px solid rgba(20, 46, 38, .12);
-  background: #213e39;
-  box-shadow: 0 18px 40px rgba(20, 46, 38, .14);
+  border: 1px solid rgba(20, 46, 38, .06);
+  background: transparent;
+  box-shadow: 0 14px 32px rgba(20, 46, 38, .10);
 }
 .detail-banner img { display: block; width: 100%; height: auto; }
 
