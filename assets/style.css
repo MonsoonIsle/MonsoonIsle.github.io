@@ -153,28 +153,16 @@ nav a:hover { color: #142e26; border-bottom-color: #c46818; }
 }
 .about .eyebrow + h2 { margin-top: 10px; }
 .game-card {
-  background: #fcfbf7;
-  border: 1px solid #e2dccb;
+  background: #ebe6d8;
+  border: 1px solid #d5ceba;
   border-radius: 18px;
-  box-shadow: 0 14px 32px rgba(20, 46, 38, .06), 0 2px 6px rgba(20, 46, 38, .04);
+  box-shadow: 0 10px 26px rgba(20, 46, 38, .06), 0 2px 6px rgba(20, 46, 38, .04);
 }
-#games.section {
-  background: linear-gradient(180deg, #152c24 0%, #0f211b 100%);
-  border: 1px solid rgba(255, 200, 87, .16);
-  border-radius: 22px;
-  padding: clamp(28px, 4vw, 44px) clamp(20px, 3.5vw, 36px);
-  margin-bottom: 52px;
-  box-shadow: 0 22px 48px rgba(15, 33, 27, .18);
-}
-#games .section-head h2 { color: #f6f3eb; }
-#games .section-head .small { color: #b8c7bf; }
 #games .game-card {
   grid-template-columns: 236px 1fr;
   gap: 40px;
   align-items: center;
   padding: 32px;
-  border-color: rgba(255, 243, 204, .22);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, .28);
 }
 #games .game-art {
   background: transparent;
@@ -191,7 +179,7 @@ nav a:hover { color: #142e26; border-bottom-color: #c46818; }
 #games .game-art:hover .game-cover { transform: scale(1.025); }
 #games .tag {
   background: #fdf1d6;
-  border: 1px solid #e8c784;
+  border: 1px solid #e4be74;
   color: #8c460c;
   font-weight: 600;
   border-radius: 999px;
@@ -211,7 +199,6 @@ nav a:hover { color: #142e26; border-bottom-color: #c46818; }
   color: #4a5f56;
 }
 @media (max-width: 760px) {
-  #games.section { margin-bottom: 36px; border-radius: 18px; }
   #games .game-card { grid-template-columns: 1fr; gap: 22px; padding: 24px; }
   #games .game-art { justify-items: start; }
   #games .game-art .game-cover { width: 144px; height: 144px; border-radius: 28px; }
