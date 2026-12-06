@@ -163,8 +163,10 @@
 .detail-gallery-grid figcaption { color: #dbe6df; margin-top: 11px; font-size: 14px; line-height: 1.5; }
 .detail-gallery-grid strong { display: block; margin-bottom: 3px; font-size: 16px; font-weight: 600; color: #faf5e8; }
 
-.detail-support { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; padding-block: clamp(36px, 5vw, 64px); }
+.detail-support { display: grid; grid-template-columns: 1fr 1.35fr; gap: clamp(20px, 4vw, 48px); align-items: start; padding-block: clamp(36px, 5vw, 64px); }
+.detail-support .eyebrow + h2 { margin-top: 10px; }
 .detail-support p { max-width: 65ch; margin-bottom: 14px; }
+.detail-support p:last-child { margin-bottom: 0; }
 
 @media (max-width: 760px) {
   .detail-overview { grid-template-areas: "icon platform" "icon title" "lead lead" "actions actions"; }
