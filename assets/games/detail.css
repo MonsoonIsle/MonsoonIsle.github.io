@@ -44,9 +44,9 @@
 .detail-overview h1 {
   grid-area: title;
   margin: 0;
-  font-size: clamp(38px, 4.3vw, 61px);
-  line-height: 1.07;
-  letter-spacing: -.045em;
+  font-size: clamp(38px, 4.3vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -.025em;
 }
 .detail-lead { grid-area: lead; max-width: 68ch; margin: 0; color: #52645b; }
 .detail-actions {
@@ -120,10 +120,11 @@
 .detail-text-instructions p:first-child { margin-top: 0; }
 .detail-instructions img { display: block; width: 100%; border-radius: 12px; }
 .detail-instructions h2, .detail-modes h2, .detail-gallery h2, .detail-support h2 {
-  font-size: clamp(26px, 3vw, 36px);
-  line-height: 1.15;
-  letter-spacing: -.035em;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -.015em;
 }
+.detail-gallery h2 { color: #faf5e8; }
 .detail-instructions p, .detail-modes p, .detail-support p { color: #475b52; }
 .detail-instructions p { margin: 12px 0 0; }
 .detail-modes { padding: clamp(32px, 4vw, 52px) 0; }
